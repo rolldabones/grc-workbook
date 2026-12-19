@@ -2,16 +2,23 @@
 
 All notable changes to this repository are documented here. Versioning follows [Semantic Versioning](https://semver.org/). The README and this file version in lockstep; prior versions are superseded, never silently overwritten.
 
+## v4.3.10 (2026-12-19, KST)
+
+Patch release, on Michael Paik's ruling of 19 December 2026 (KST): production credit lines are removed from this repository. No module or instrument changes.
+
+- **`CHANGELOG.md`:** the credit line is removed from earlier entries. Nothing else in them changes.
+- README and `CITATION.cff` to v4.3.10.
+
 ## v4.3.9 (2026-11-26, KST)
 
-Patch release: pointers only. On Michael Paik's rulings of 26 November 2026, recorded in DISPOSITION.md in the profile repository: thirteen repositories of the account were archived that day as dated editions. Prepared with Claude, approved by Michael Paik.
+Patch release: pointers only. On Michael Paik's rulings of 26 November 2026, recorded in DISPOSITION.md in the profile repository: thirteen repositories of the account were archived that day as dated editions.
 
 - **README, Part of the ecosystem:** the 2 archived neighbors are marked "archived edition", with one sentence pointing to DISPOSITION.md. No module or instrument changes.
 - README title block, the Current version note, Suggested attribution, How to Cite and `CITATION.cff` (both version fields) to v4.3.9. No file is added, removed, renamed or moved.
 
 ## v4.3.8 (2026-11-26, KST)
 
-Patch release. Two doctrine sentences in the README corrected against DOCTRINE.md. Account review of 10 November 2026, High findings, accepted by Michael Paik that day (`account-maintenance/reviews/2026-11-10/Recommended_Rulings_Account_v0.2.md`); worked ahead of the repository's rotation slot on his ruling of 26 November 2026. Prepared with Claude, approved by Michael Paik.
+Patch release. Two doctrine sentences in the README corrected against DOCTRINE.md. Account review of 10 November 2026, High findings, accepted by Michael Paik that day (`account-maintenance/reviews/2026-11-10/Recommended_Rulings_Account_v0.2.md`); worked ahead of the repository's rotation slot on his ruling of 26 November 2026.
 
 - **The Slow AI sentence that introduces Part II** (CSV row 942, ruling #55) read "Slow AI is the precondition that AI which cannot be governed, explained and audited is not deployed.", the one variant compression of the three; the Informed Intent and Final Liability sentences beside it were already verbatim. It now carries the section 8 short form verbatim.
 - **The Final Liability sentence in The Three Doctrines** (CSV row 943, ruling #56) read "Final Liability is the constraint that no consequential artificial intelligence action is attributed solely to a system." "Solely" allowed an outcome to be attributed in part to the system, against DOCTRINE.md section 3, and "consequential artificial intelligence action" is the wording v4.3.6 struck from the epigraph. It now reads: every material outcome produced by an artificial intelligence system attaches to a named human owner, and none attaches to the system.
@@ -20,18 +27,18 @@ Patch release. Two doctrine sentences in the README corrected against DOCTRINE.m
 
 ## v4.3.7 (2026-11-09, KST)
 
-Patch release. Train D of the improvement rotation (review of 24 October 2026). Prepared with Claude, approved by Michael Paik.
+Patch release. Train D of the improvement rotation (review of 24 October 2026).
 
 - README, License: one line points to `rolldabones/LICENSING.md` (v1.0.0, new), which states that this workbook's CC BY-SA 4.0 permits commercial use, that the account's other licenses are NonCommercial and that the two do not mix, and records the Consultant Workbook's adaptation of this workbook as the author's own.
 - README title block, the Current version note, Suggested attribution, How to Cite and `CITATION.cff` (both version fields) to v4.3.7; no module changed.
 
 ## v4.3.6 (2026-11-02, KST)
 
-Patch release. The Final Liability epigraph in the doctrines block (README) read "Every consequential artificial intelligence action attaches to a named human ...", neither DOCTRINE.md section 3 nor a section 8 short form, while the Slow AI and Informed Intent epigraphs are verbatim; it now carries the section 8 short form verbatim. Found by the whole-account review of 24 October 2026 (reader report 02); train B. Version occurrences to v4.3.6. Prepared with Claude, approved by Michael Paik.
+Patch release. The Final Liability epigraph in the doctrines block (README) read "Every consequential artificial intelligence action attaches to a named human ...", neither DOCTRINE.md section 3 nor a section 8 short form, while the Slow AI and Informed Intent epigraphs are verbatim; it now carries the section 8 short form verbatim. Found by the whole-account review of 24 October 2026 (reader report 02); train B. Version occurrences to v4.3.6.
 
 ## v4.3.5 (2026-10-20, KST)
 
-Patch. Independent review of 20 October 2026; changes made with Claude, approved by Michael Paik.
+Patch. Independent review of 20 October 2026.
 
 - Legal and standards references corrected against primary sources. The Burgundy Book is named as the OCEG GRC Assessment Framework™ 3.5.1, and GRC Capability Model™ is marked as a trademark, not a registered one (GWB-02, GWB-23). The regulatory-currency note is re-dated and adds the Article 5(1)(ba) and (bb) prohibitions and the Article 111(4) transition for Article 50(2), both applying from 2 December 2026 (GWB-05). The Module 14 worked example adds the Article 6(3) derogation, its profiling exclusion, the Article 6(4) documentation duty and the Article 49(2) registration, and gives the deferred dates of 2 December 2027 and 2 August 2028 (GWB-10, GWB-12). The GDPR Article 22 constraint is restated on its three exceptions (GWB-11). The note on AI law is qualified as the author's synthesis, with the EU AI Act duties that do not turn on reasonableness (GWB-04).
 - Doctrine statements aligned with DOCTRINE.md. The Final Liability statements in About This Workbook and Module 11 use the section 8 sentence form, and the remaining "carries the consequence" lines are recast (GWB-06). Informed Intent now states both limbs, the instrument (purpose, authority, boundaries, exit) and the authorizer, and Module 10 gains an instrument line in its worksheet and an instrument record in its outputs (GWB-09).
