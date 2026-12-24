@@ -2,6 +2,16 @@
 
 All notable changes to this repository are documented here. Versioning follows [Semantic Versioning](https://semver.org/). The README and this file version in lockstep; prior versions are superseded, never silently overwritten.
 
+## v4.3.11 (2026-12-24, KST)
+
+Patch release, on Michael Paik's rulings of 6 and 18 December 2026 (KST). No module, gate or instrument changes. A further December release, as an exception to one release per repository per month, on his instruction of 24 December 2026 to run the January sweep early.
+
+- **README, The Three Doctrines:** the authorizer limb of Informed Intent covers any artificial intelligence action. "Consequential" narrowed it.
+- **README, Module 8:** objectives are the time the hands are set to show; the hands themselves are decisions and actions, as the next paragraph and the table have it.
+- **README, Module 10:** The Definition of Done is marked as an archived edition.
+- **README, Module 16:** one pointer to the five practice rules of the Slow AI Kitchen's Lean AI module, an addition on his ruling.
+- README title block, the Current version note, Suggested attribution, How to Cite and `CITATION.cff` (both version fields) to v4.3.11.
+
 ## v4.3.10 (2026-12-19, KST)
 
 Patch release, on Michael Paik's ruling of 19 December 2026 (KST): production credit lines are removed from this repository. No module or instrument changes.

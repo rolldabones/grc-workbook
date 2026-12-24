@@ -12,7 +12,7 @@ Built on the Open Compliance and Ethics Group (OCEG) GRC Capability Model
 
 Son-U Michael Paik
 
-*v4.3.10, 19 December 2026 (Korea Standard Time, KST)*
+*v4.3.11, 24 December 2026 (Korea Standard Time, KST)*
 
 ---
 
@@ -122,7 +122,7 @@ Slow AI: AI that cannot be governed, explained and audited is not deployed; the 
 
 Informed Intent: no AI system acts without prior authorization stating its purpose, authority, boundaries and exit, given by a human who meets the five authorizer conditions. The doctrine has two limbs, both required, as stated in [DOCTRINE.md](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md) section 2. The instrument is what the authorization must contain: purpose, authority, boundaries, exit. The authorizer is whether the signature counts, and this workbook operationalizes that limb as the five-condition gate of Module 10.
 
-The authorizer limb requires that any consequential artificial intelligence action be authorized by a human who has the knowledge, the evidence, the authority, the time and the permission to authorize it. Each of the five conditions is necessary. A signature without knowledge is administrative. A signature without evidence is unfounded. A signature without authority is invalid. A signature without time is reflexive. A signature without permission is unfree. The doctrine is operationalized by treating each authorization point in the cycle as a five-condition gate. It is the watch's crown. Small, decisive, valid only when turned by a hand that knows what is being set.
+The authorizer limb requires that any artificial intelligence action be authorized by a human who has the knowledge, the evidence, the authority, the time and the permission to authorize it. Each of the five conditions is necessary. A signature without knowledge is administrative. A signature without evidence is unfounded. A signature without authority is invalid. A signature without time is reflexive. A signature without permission is unfree. The doctrine is operationalized by treating each authorization point in the cycle as a five-condition gate. It is the watch's crown. Small, decisive, valid only when turned by a hand that knows what is being set.
 
 **Final Liability**
 
@@ -527,7 +527,7 @@ The balance wheel oscillates. It gives rhythm to the movement. In the GRC capabi
 
 ***Display and exterior***
 
-Several capability elements map directly to what the user sees. Direction is the dial layout, the statement of what this watch is for. Objectives are the displayed hands. Policies are the technical specification sheet. Communication is the dial markers, what is shown to the user. Education is the apprenticeship of the watchmaker who must service the instrument.
+Several capability elements map directly to what the user sees. Direction is the dial layout, the statement of what this watch is for. Objectives are the time the hands are set to show. Policies are the technical specification sheet. Communication is the dial markers, what is shown to the user. Education is the apprenticeship of the watchmaker who must service the instrument.
 
 The dial displays time. A dial can be beautiful and wrong. Dashboards soothe executives. Heat maps look analytical. Maturity scores look precise. A good dial shows decision-useful information. The hands are decisions and actions visible to the world. The public does not see the movement first. It sees the hands. The crystal protects the dial while allowing visibility. Transparency is not total exposure. It is the right observer seeing what is needed to trust the instrument. The case is the institutional boundary: corporate structure, jurisdictional footprint, policies, contracts, insurance and third-party relationships. It protects the movement from dust, water, pressure, shock and tampering.
 
@@ -626,7 +626,7 @@ Slow AI is a written discipline. Verbal commitments do not satisfy it.
 
 Informed Intent treats every authorization for a consequential artificial intelligence action as a gate with five conditions. Knowledge. Evidence. Authority. Time. Permission. The gate is open only when all five are present. A gate that opens with any condition missing is a procedural defect, not a successful authorization.
 
-The doctrine matters because most artificial intelligence harms occur after a human signature. The signature is real. The intent behind it is not. Informed Intent is the discipline that distinguishes meaningful authorization from clerical confirmation. At task level, the knowledge condition has a working instrument: the Definition of Done, developed with its confirmation discipline in *The Definition of Done Is the Work of the Human* ([github.com/rolldabones/definition-of-done](https://github.com/rolldabones/definition-of-done)).
+The doctrine matters because most artificial intelligence harms occur after a human signature. The signature is real. The intent behind it is not. Informed Intent is the discipline that distinguishes meaningful authorization from clerical confirmation. At task level, the knowledge condition has a working instrument: the Definition of Done, developed with its confirmation discipline in *The Definition of Done Is the Work of the Human* ([github.com/rolldabones/definition-of-done](https://github.com/rolldabones/definition-of-done), an archived edition).
 
 **APPLICATION**
 
@@ -943,7 +943,7 @@ Switches are pre-authorized moves that remove the agent from the loop. Cut acces
 
 Final Liability for agentic systems is heightened. The named human is named in advance, the evidence pack is automated to capture every agent action with full provenance and the corrective and preventive action capacity is sized for the velocity of the agent. A slow corrective and preventive action regime cannot govern a fast agent.
 
-Informed Intent applies at scope expansion. Each expansion of agent scope is an authorization gate that runs the five conditions. Each expansion is documented with the expected benefit, the residual risk and the named approver. Scope expansion without the gate is the most common agentic governance failure.
+Informed Intent applies at scope expansion. Each expansion of agent scope is an authorization gate that runs the five conditions. Each expansion is documented with the expected benefit, the residual risk and the named approver. Scope expansion without the gate is the most common agentic governance failure. A step toward more autonomy is justified in writing; the [five practice rules](https://github.com/rolldabones/slow-ai-kitchen/blob/main/lean-ai.md#five-practice-rules) in the Slow AI Kitchen's Lean AI module say on what questions.
 
 **WORKSHEET**
 
@@ -1223,7 +1223,7 @@ Commercial use is permitted under this license; how it sits beside the account's
 
 The four components, twenty elements, ten Universal Outcomes, Starting Points and the concept of Principled Performance are taken from the OCEG GRC Capability Model 3.5 (Red Book), an open standard distributed under a Creative Commons Attribution-ShareAlike license. The whole-document share-alike licensing of this workbook honors the terms of that source. Principled Performance and OCEG are registered trademarks of OCEG, and GRC Capability Model™ is a trademark of OCEG.
 
-Suggested attribution: Son-U Michael Paik, *The Governance, Risk Management and Compliance Workbook*, v4.3.10 (2026), [github.com/rolldabones/grc-workbook](https://github.com/rolldabones/grc-workbook), CC BY-SA 4.0.
+Suggested attribution: Son-U Michael Paik, *The Governance, Risk Management and Compliance Workbook*, v4.3.11 (2026), [github.com/rolldabones/grc-workbook](https://github.com/rolldabones/grc-workbook), CC BY-SA 4.0.
 
 Nothing in this workbook is legal advice. The legal standing of any specific obligation is for qualified counsel to determine. References to statutes, regulations and standards reflect the instruments as at the version date and are subject to ongoing implementation adjustments.
 
@@ -1275,11 +1275,11 @@ The workbook itself is auditable work product. Reader, instructor and assessor a
 
 ## Version History
 
-Current version: **v4.3.10 (19 December 2026, KST)**. Patch release: production credit lines are removed from the changelog; no module or instrument changes. v4.3.9 marked the two neighbors archived on 26 November 2026, grc and RedCap-01, as archived editions. Earlier releases, and the superseded wording each one struck, are recorded in [CHANGELOG.md](CHANGELOG.md).
+Current version: **v4.3.11 (24 December 2026, KST)**. Patch release: corrections in Modules 8 to 10 and a pointer in Module 16. v4.3.10 removed production credit lines from the changelog. v4.3.9 marked the two neighbors archived on 26 November 2026, grc and RedCap-01, as archived editions. Earlier releases, and the superseded wording each one struck, are recorded in [CHANGELOG.md](CHANGELOG.md).
 
 ## How to Cite
 
-> Paik, Son-U Michael. *The Governance, Risk Management and Compliance Workbook*, v4.3.10. GRC Solutions Korea, 2026. https://github.com/rolldabones/grc-workbook
+> Paik, Son-U Michael. *The Governance, Risk Management and Compliance Workbook*, v4.3.11. GRC Solutions Korea, 2026. https://github.com/rolldabones/grc-workbook
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 
