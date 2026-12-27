@@ -2,6 +2,16 @@
 
 All notable changes to this repository are documented here. Versioning follows [Semantic Versioning](https://semver.org/). The README and this file version in lockstep; prior versions are superseded, never silently overwritten.
 
+## v4.3.12 (2026-12-28, KST)
+
+Patch release, on Michael Paik's rulings of 28 December 2026 (KST) after a full read of the twelve repositories that are not archived. No module is added or removed. A further December release, on his instruction of the same day.
+
+- **Module 10:** the authorizer gate covers any AI action, which may be one act or a bounded class of acts. An authorization fails if any of the four elements or the care due is missing, or if its exit works only when the model agrees. An act that can only be compensated is not reversible.
+- **EU AI Act (Module 14 and the closing parts):** the three Article 25(1) grounds with their high-risk limit; the application dates of 2 December 2027 and 2 August 2028; the Article 50(2) transition as ended. Read on 28 December 2026 in the consolidated text of 27 July 2026. Two links go to the Official Journal.
+- **Final Liability:** it allocates accountability inside the organization and does not place the legal duty; it attaches whether or not the record survives.
+- **Other corrections:** the human-review condition for responses that affect users or partners, the Watch Analogue rows, the length of the GRC Capability Model's present structure and the list of parts each module has.
+- README title block, Current version, Suggested attribution, How to Cite and `CITATION.cff` (both version fields) to v4.3.12.
+
 ## v4.3.11 (2026-12-24, KST)
 
 Patch release, on Michael Paik's rulings of 6 and 18 December 2026 (KST). No module, gate or instrument changes. A further December release, as an exception to one release per repository per month, on his instruction of 24 December 2026 to run the January sweep early.
