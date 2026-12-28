@@ -12,7 +12,7 @@ Built on the Open Compliance and Ethics Group (OCEG) GRC Capability Model
 
 Son-U Michael Paik
 
-*v4.3.12, 28 December 2026 (Korea Standard Time, KST)*
+*v4.3.13, 28 December 2026 (Korea Standard Time, KST)*
 
 ---
 
@@ -646,7 +646,7 @@ The five conditions are tested at the level of the action, not the level of the 
 
 Use a single artificial intelligence authorization in the organization as the test case. Run the five conditions against it.
 
-- Instrument. Confirm that the authorization states its purpose, authority, boundaries and exit. Record the boundaries, with the care due, and the exit as written. The care due is what is checked, by whom or by what, how deeply and how often. An authorization fails this line if any of the four elements is missing or if it states no care due. It also fails if the model can alter or disable the exit or if the exit works only when the model agrees.
+- Instrument. Confirm that the authorization states its purpose, authority, boundaries and exit. Record the boundaries, with the care due, and the exit as written. The care due is what is checked, by whom or by what, how deeply and how often. An authorization fails this line if any of the four elements is missing or if it states no care due. It also fails if the model or its tools can alter or disable the exit or if the exit works only when the model agrees.
 - Knowledge. State what the authorizing human is required to know in order to authorize. Confirm whether that knowledge is documented.
 - Evidence. List the evidence available at the moment of authorization. Confirm whether dissenting views and alternatives considered are included.
 - Authority. Confirm that the authorizing human has the documented institutional power to bind the organization to the action.
@@ -1223,7 +1223,7 @@ Commercial use is permitted under this license; how it sits beside the account's
 
 The four components, twenty elements, ten Universal Outcomes, Starting Points and the concept of Principled Performance are taken from the OCEG GRC Capability Model 3.5 (Red Book), an open standard distributed under a Creative Commons Attribution-ShareAlike license. The whole-document share-alike licensing of this workbook honors the terms of that source. Principled Performance and OCEG are registered trademarks of OCEG, and GRC Capability Model™ is a trademark of OCEG.
 
-Suggested attribution: Son-U Michael Paik, *The Governance, Risk Management and Compliance Workbook*, v4.3.12 (2026), [github.com/rolldabones/grc-workbook](https://github.com/rolldabones/grc-workbook), CC BY-SA 4.0.
+Suggested attribution: Son-U Michael Paik, *The Governance, Risk Management and Compliance Workbook*, v4.3.13 (2026), [github.com/rolldabones/grc-workbook](https://github.com/rolldabones/grc-workbook), CC BY-SA 4.0.
 
 Nothing in this workbook is legal advice. The legal standing of any specific obligation is for qualified counsel to determine. References to statutes, regulations and standards reflect the instruments as at the version date and are subject to ongoing implementation adjustments.
 
@@ -1275,11 +1275,11 @@ The workbook itself is auditable work product. Reader, instructor and assessor a
 
 ## Version History
 
-Current version: **v4.3.12 (28 December 2026, KST)**. Patch release: Module 10 follows DOCTRINE.md v1.3.0, and the statements on the EU AI Act are corrected. v4.3.11 corrected The Three Doctrines and Modules 8 and 10 and added a pointer in Module 16. v4.3.10 removed production credit lines from the changelog. v4.3.9 marked the two neighbors archived on 26 November 2026, grc and RedCap-01, as archived editions. Earlier releases, and the superseded wording each one struck, are recorded in [CHANGELOG.md](CHANGELOG.md).
+Current version: **v4.3.13 (28 December 2026, KST)**. Patch release: in Module 10 the exit is held outside the control of the model's tools too. v4.3.12, the same day, brought Module 10 into line with DOCTRINE.md v1.3.0 and corrected the statements on the EU AI Act. v4.3.11 corrected The Three Doctrines and Modules 8 and 10 and added a pointer in Module 16. v4.3.10 removed production credit lines from the changelog. v4.3.9 marked the two neighbors archived on 26 November 2026, grc and RedCap-01, as archived editions. Earlier releases, and the superseded wording each one struck, are recorded in [CHANGELOG.md](CHANGELOG.md).
 
 ## How to Cite
 
-> Paik, Son-U Michael. *The Governance, Risk Management and Compliance Workbook*, v4.3.12. GRC Solutions Korea, 2026. https://github.com/rolldabones/grc-workbook
+> Paik, Son-U Michael. *The Governance, Risk Management and Compliance Workbook*, v4.3.13. GRC Solutions Korea, 2026. https://github.com/rolldabones/grc-workbook
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 
