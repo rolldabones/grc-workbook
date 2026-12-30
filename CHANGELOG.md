@@ -2,6 +2,15 @@
 
 All notable changes to this repository are documented here. Versioning follows [Semantic Versioning](https://semver.org/). The README and this file version in lockstep; prior versions are superseded, never silently overwritten.
 
+## v4.4.0 (2026-12-30, KST)
+
+Minor release, on Michael Paik's instruction of 30 December 2026 (KST). Module 17 follows DOCTRINE.md v1.4.0, section 4.1. A further December release, on the same instruction.
+
+- **Module 17, APPLICATION:** five tests of the conditions under which people exercise judgment: successful operations, withdrawal of supervision, capacity to intervene, allocation of responsibility and learning from failure, each with the evidence required and its failure condition. They have not been validated in use. They examine the arrangement and are not used to measure or discipline the people in it.
+- **Module 17, WORKSHEET:** one line, Conditions, runs the five tests.
+- The Governance Test in Module 18 is unchanged: thirty-seven items, the same critical items and the same thresholds.
+- README title block, Current version, Suggested attribution, How to Cite and `CITATION.cff` (both version fields) to v4.4.0.
+
 ## v4.3.13 (2026-12-28, KST)
 
 Patch release, after a second reading of the day's earlier release, on Michael Paik's instruction of 28 December 2026 (KST). Corrections only. A further December release, on the same instruction.

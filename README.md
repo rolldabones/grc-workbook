@@ -12,7 +12,7 @@ Built on the Open Compliance and Ethics Group (OCEG) GRC Capability Model
 
 Son-U Michael Paik
 
-*v4.3.13, 28 December 2026 (Korea Standard Time, KST)*
+*v4.4.0, 30 December 2026 (Korea Standard Time, KST)*
 
 ---
 
@@ -985,6 +985,18 @@ Independence is structural. The audit function, often called the third line, doe
 
 Conformity assessment regimes apply to high-consequence AI in many jurisdictions. The typical pattern produces a technical file, a declaration of conformity and, where applicable, a registration, marking or certification. The conformity assessment does not replace ongoing assurance. It is a point-in-time event with post-market obligations. The reader is expected to identify the equivalent conformity, registration, certification or pre-deployment obligation applicable to each system in each jurisdiction and to maintain the corresponding technical file. The method of evidencing conformity is consistent across regimes even where the regulator and the document set differ.
 
+Human judgment is part of the system under audit. An organization that relies on a person's judgment assumes responsibility for the conditions under which that judgment is exercised ([DOCTRINE.md](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md#41-the-conditions-of-accountability), section 4.1). Five tests examine those conditions.
+
+| Test | Evidence required | Failure condition |
+|---|---|---|
+| **Successful operations** | Original outputs, material corrections, interventions and released work | The organization cannot establish how acceptable results were achieved. |
+| **Withdrawal of supervision** | Representative testing under the proposed operating conditions | The business case relies solely on results obtained under more extensive supervision. |
+| **Capacity to intervene** | Realistic exercises, response records, current competence and consequences of stopping | Intervention exists formally but cannot reliably be exercised when required. |
+| **Allocation of responsibility** | Decisions concerning design, staffing, workload, authority, objections and overrides | The record identifies the operator while leaving material upstream decisions unattributed. |
+| **Learning from failure** | Reconstruction of contemporaneous circumstances, comparable successful work and testing of proposed remedies | The organization closes the inquiry upon finding an individual error or introduces controls without examining their consequences. |
+
+The five tests are the author's method and have not been validated in use. They are not items of the Governance Test in Module 18 and do not change its count. Do not make every intervention a separately reportable event, because that adds to the load the tests examine. Representative sampling, existing operational evidence and protected practitioner accounts should ordinarily provide the starting point. The tests examine the arrangement. Their results are not used to measure or discipline the people in it, who would otherwise stop disclosing what they correct.
+
 Sector certification, third-party audit and customer audit are additional layers. The organization that is mature in AI governance treats each as a planned event rather than an interruption.
 
 **WORKSHEET**
@@ -995,6 +1007,7 @@ Build the AI audit plan against the inventory.
 - Evidence. For each system, identify the four evidence layers and any layer currently absent.
 - Independence. Confirm the audit function's reporting line and access.
 - Conformity. For each system subject to a high-consequence classification under any applicable regime, identify the technical file or equivalent documentation status and the named owner. Different jurisdictions impose analogous obligations under different document sets and the reader is responsible for identifying them.
+- Conditions. For each system whose controls depend on a person intervening, run the five tests above. Record the evidence examined and any failure condition met.
 - Cadence. Define audit cadence per consequence tier. Identify any system overdue.
 - Incidents. Maintain an AI incident register recording each incident and near miss, its named owner and its corrective and preventive action. Review the register at least quarterly.
 
@@ -1223,7 +1236,7 @@ Commercial use is permitted under this license; how it sits beside the account's
 
 The four components, twenty elements, ten Universal Outcomes, Starting Points and the concept of Principled Performance are taken from the OCEG GRC Capability Model 3.5 (Red Book), an open standard distributed under a Creative Commons Attribution-ShareAlike license. The whole-document share-alike licensing of this workbook honors the terms of that source. Principled Performance and OCEG are registered trademarks of OCEG, and GRC Capability Model™ is a trademark of OCEG.
 
-Suggested attribution: Son-U Michael Paik, *The Governance, Risk Management and Compliance Workbook*, v4.3.13 (2026), [github.com/rolldabones/grc-workbook](https://github.com/rolldabones/grc-workbook), CC BY-SA 4.0.
+Suggested attribution: Son-U Michael Paik, *The Governance, Risk Management and Compliance Workbook*, v4.4.0 (2026), [github.com/rolldabones/grc-workbook](https://github.com/rolldabones/grc-workbook), CC BY-SA 4.0.
 
 Nothing in this workbook is legal advice. The legal standing of any specific obligation is for qualified counsel to determine. References to statutes, regulations and standards reflect the instruments as at the version date and are subject to ongoing implementation adjustments.
 
@@ -1275,11 +1288,11 @@ The workbook itself is auditable work product. Reader, instructor and assessor a
 
 ## Version History
 
-Current version: **v4.3.13 (28 December 2026, KST)**. Patch release: in Module 10 the exit is held outside the control of the model's tools too. v4.3.12, the same day, brought Module 10 into line with DOCTRINE.md v1.3.0 and corrected the statements on the EU AI Act. v4.3.11 corrected The Three Doctrines and Modules 8 and 10 and added a pointer in Module 16. v4.3.10 removed production credit lines from the changelog. v4.3.9 marked the two neighbors archived on 26 November 2026, grc and RedCap-01, as archived editions. Earlier releases, and the superseded wording each one struck, are recorded in [CHANGELOG.md](CHANGELOG.md).
+Current version: **v4.4.0 (30 December 2026, KST)**. Minor release: Module 17 gains five tests of the conditions under which people exercise judgment, after DOCTRINE.md v1.4.0, section 4.1. v4.3.13 (28 December 2026) held the exit in Module 10 outside the control of the model's tools too. v4.3.12, the same day, brought Module 10 into line with DOCTRINE.md v1.3.0 and corrected the statements on the EU AI Act. v4.3.11 corrected The Three Doctrines and Modules 8 and 10 and added a pointer in Module 16. v4.3.10 removed production credit lines from the changelog. v4.3.9 marked the two neighbors archived on 26 November 2026, grc and RedCap-01, as archived editions. Earlier releases, and the superseded wording each one struck, are recorded in [CHANGELOG.md](CHANGELOG.md).
 
 ## How to Cite
 
-> Paik, Son-U Michael. *The Governance, Risk Management and Compliance Workbook*, v4.3.13. GRC Solutions Korea, 2026. https://github.com/rolldabones/grc-workbook
+> Paik, Son-U Michael. *The Governance, Risk Management and Compliance Workbook*, v4.4.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/grc-workbook
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 
