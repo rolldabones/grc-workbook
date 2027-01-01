@@ -12,13 +12,15 @@ Built on the Open Compliance and Ethics Group (OCEG) GRC Capability Model
 
 Son-U Michael Paik
 
-*v4.4.0, 30 December 2026 (Korea Standard Time, KST)*
+*v4.4.1, 2 January 2027 (Korea Standard Time, KST)*
 
 ---
 
 ## About This Workbook and Repository
 
 This repository publishes the Governance, Risk Management and Compliance Workbook as a free professional resource under a Creative Commons Attribution-ShareAlike 4.0 license. The workbook is a working instrument for building, augmenting and auditing an integrated governance, risk management and compliance capability. It is written for general counsel, compliance officers, risk leaders, auditors and the executives who sponsor them. It is built on the OCEG GRC Capability Model 3.5 and anchored in three operating doctrines developed in the author's book *Final Liability Rests with the Human* and operationalized in the companion methodology *Slow AI Kitchen* ([github.com/rolldabones/slow-ai-kitchen](https://github.com/rolldabones/slow-ai-kitchen)).
+
+**In use and still changing.** This workbook belongs to a body of work that the author uses with Clients and keeps revising. Use is not proof, and no result is claimed from it: [How this work is used](https://github.com/rolldabones/rolldabones/blob/main/README.md#how-this-work-is-used).
 
 Fork it, mark it up, refuse where refusal is warranted, substitute jurisdiction-specific or sector-specific language and bring the artifacts it produces into the operating cadence of your enterprise. The document is designed to be read top to bottom once and then worked module by module. Module outputs are formatted as checklists so a forked copy can track completion. To work one module on its own, copy its section from the module heading to the end of its OUTPUTS checklist into a working file; the Artifact Index names the outputs to carry with it. The [Artifact Index](#artifact-index) maps every module output to the Governance Test item it evidences. Version history is recorded in [CHANGELOG.md](CHANGELOG.md), with the current version noted at the [end of the document](#version-history). Attribution and use terms are stated in [License and Attribution](#license-and-attribution).
 
@@ -995,7 +997,7 @@ Human judgment is part of the system under audit. An organization that relies on
 | **Allocation of responsibility** | Decisions concerning design, staffing, workload, authority, objections and overrides | The record identifies the operator while leaving material upstream decisions unattributed. |
 | **Learning from failure** | Reconstruction of contemporaneous circumstances, comparable successful work and testing of proposed remedies | The organization closes the inquiry upon finding an individual error or introduces controls without examining their consequences. |
 
-The five tests are the author's method and have not been validated in use. They are not items of the Governance Test in Module 18 and do not change its count. Do not make every intervention a separately reportable event, because that adds to the load the tests examine. Representative sampling, existing operational evidence and protected practitioner accounts should ordinarily provide the starting point. The tests examine the arrangement. Their results are not used to measure or discipline the people in it, who would otherwise stop disclosing what they correct.
+The five tests are the author's method. They rest on a practitioner's judgment, and no validation study underlies them. They are not items of the Governance Test in Module 18 and do not change its count. Do not make every intervention a separately reportable event, because that adds to the load the tests examine. Representative sampling, existing operational evidence and protected practitioner accounts should ordinarily provide the starting point. The tests examine the arrangement. Their results are not used to measure or discipline the people in it, who would otherwise stop disclosing what they correct.
 
 Sector certification, third-party audit and customer audit are additional layers. The organization that is mature in AI governance treats each as a planned event rather than an interruption.
 
@@ -1236,7 +1238,7 @@ Commercial use is permitted under this license; how it sits beside the account's
 
 The four components, twenty elements, ten Universal Outcomes, Starting Points and the concept of Principled Performance are taken from the OCEG GRC Capability Model 3.5 (Red Book), an open standard distributed under a Creative Commons Attribution-ShareAlike license. The whole-document share-alike licensing of this workbook honors the terms of that source. Principled Performance and OCEG are registered trademarks of OCEG, and GRC Capability Model™ is a trademark of OCEG.
 
-Suggested attribution: Son-U Michael Paik, *The Governance, Risk Management and Compliance Workbook*, v4.4.0 (2026), [github.com/rolldabones/grc-workbook](https://github.com/rolldabones/grc-workbook), CC BY-SA 4.0.
+Suggested attribution: Son-U Michael Paik, *The Governance, Risk Management and Compliance Workbook*, v4.4.1 (2027), [github.com/rolldabones/grc-workbook](https://github.com/rolldabones/grc-workbook), CC BY-SA 4.0.
 
 Nothing in this workbook is legal advice. The legal standing of any specific obligation is for qualified counsel to determine. References to statutes, regulations and standards reflect the instruments as at the version date and are subject to ongoing implementation adjustments.
 
@@ -1288,11 +1290,11 @@ The workbook itself is auditable work product. Reader, instructor and assessor a
 
 ## Version History
 
-Current version: **v4.4.0 (30 December 2026, KST)**. Minor release: Module 17 gains five tests of the conditions under which people exercise judgment, after DOCTRINE.md v1.4.0, section 4.1. v4.3.13 (28 December 2026) held the exit in Module 10 outside the control of the model's tools too. v4.3.12, the same day, brought Module 10 into line with DOCTRINE.md v1.3.0 and corrected the statements on the EU AI Act. v4.3.11 corrected The Three Doctrines and Modules 8 and 10 and added a pointer in Module 16. v4.3.10 removed production credit lines from the changelog. v4.3.9 marked the two neighbors archived on 26 November 2026, grc and RedCap-01, as archived editions. Earlier releases, and the superseded wording each one struck, are recorded in [CHANGELOG.md](CHANGELOG.md).
+Current version: **v4.4.1 (2 January 2027, KST)**. Patch release: the workbook says how it is used and what that does not show. v4.4.0 (30 December 2026) added to Module 17 five tests of the conditions under which people exercise judgment, after DOCTRINE.md v1.4.0, section 4.1. v4.3.13 (28 December 2026) held the exit in Module 10 outside the control of the model's tools too. v4.3.12, the same day, brought Module 10 into line with DOCTRINE.md v1.3.0 and corrected the statements on the EU AI Act. v4.3.11 corrected The Three Doctrines and Modules 8 and 10 and added a pointer in Module 16. v4.3.10 removed production credit lines from the changelog. v4.3.9 marked the two neighbors archived on 26 November 2026, grc and RedCap-01, as archived editions. Earlier releases, and the superseded wording each one struck, are recorded in [CHANGELOG.md](CHANGELOG.md).
 
 ## How to Cite
 
-> Paik, Son-U Michael. *The Governance, Risk Management and Compliance Workbook*, v4.4.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/grc-workbook
+> Paik, Son-U Michael. *The Governance, Risk Management and Compliance Workbook*, v4.4.1. GRC Solutions Korea, 2027. https://github.com/rolldabones/grc-workbook
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 

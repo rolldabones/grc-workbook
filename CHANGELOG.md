@@ -2,6 +2,14 @@
 
 All notable changes to this repository are documented here. Versioning follows [Semantic Versioning](https://semver.org/). The README and this file version in lockstep; prior versions are superseded, never silently overwritten.
 
+## v4.4.1 (2027-01-02, KST)
+
+Patch release: how the workbook speaks of its own use, on Michael Paik's instruction of 2 January 2027 (KST). No item, critical item, threshold or worksheet changes.
+
+- **About This Workbook and Repository:** a short form. The workbook belongs to a body of work that is in use with Clients and still changing; use is not proof.
+- **Module 17:** the five tests rest on a practitioner's judgment, and no validation study underlies them. This replaces the statement that they had not been validated in use. The basis of the thresholds in Module 18 stands as written.
+- README title block, Current version, Suggested attribution, How to Cite and `CITATION.cff` (both version fields and the year) to v4.4.1.
+
 ## v4.4.0 (2026-12-30, KST)
 
 Minor release, on Michael Paik's instruction of 30 December 2026 (KST). Module 17 follows DOCTRINE.md v1.4.0, section 4.1. A further December release, on the same instruction.
